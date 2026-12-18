@@ -1,0 +1,17 @@
+[project]
+name = "gis-tutorial"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "geopandas>=1.2.1",
+    "marimo>=0.26.1",
+    "matplotlib>=3.11.2",
+    "networkx>=3.7",
+    "numpy>=2.5.5",
+    "osmnx>=2.2.0",
+    "scikit-learn>=1.10.0",
+    "shapely>=2.2.0",
+    "srtm-py>=0.3.7",
+]

@@ -1,0 +1,15 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Marimo session files
+__marimo__/
+
+# OSMnx cache
+cache/
+
+# Editor settings
+.vscode/
